@@ -88,10 +88,12 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Math
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2396-strictly-palindromic-number) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3360-stone-removal-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0239-sliding-window-maximum) |
+## Number Theory
+|  |
+| ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 <!---LeetCode Topics End-->
