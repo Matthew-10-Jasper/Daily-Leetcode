@@ -35,6 +35,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3693-climbing-stairs-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3693-climbing-stairs-ii) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Matrix
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | [3360-stone-removal-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3895-count-digit-appearances](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
 ## Simulation
 |  |
