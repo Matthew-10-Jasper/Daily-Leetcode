@@ -96,6 +96,7 @@
 ## Math
 |  |
 | ------- |
+| [1551-minimum-operations-to-make-array-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2396-strictly-palindromic-number](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
