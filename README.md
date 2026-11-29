@@ -15,6 +15,7 @@
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1470-shuffle-the-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1470-shuffle-the-array) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1882-process-tasks-using-servers](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
@@ -57,6 +58,7 @@
 | [0414-third-maximum-number](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2747-count-zero-request-servers](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2747-count-zero-request-servers) |
@@ -83,6 +85,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0011-container-with-most-water) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Linked List
@@ -93,6 +96,7 @@
 ## Math
 |  |
 | ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2396-strictly-palindromic-number](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3360-stone-removal-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3360-stone-removal-game) |
@@ -178,4 +182,8 @@
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Game Theory
+|  |
+| ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 <!---LeetCode Topics End-->
