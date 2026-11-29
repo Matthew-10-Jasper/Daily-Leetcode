@@ -1,12 +1,16 @@
-
 class Solution(object):
     def maxCoins(self, piles):
-        piles.sort(reverse=True)
-
-        n = len(piles) // 3
-        c = 0
-
-        for i in range(1, 2*n, 2):
-            c += piles[i]
-
+        """
+        :type piles: List[int]
+        :rtype: int
+        """
+        n=len(piles)//3
+        piles.sort(reverse = True)
+        c=0
+        i=1
+        while i<len(piles)-n:
+            c+=piles[i]
+            i+=2
         return c
+
+        
