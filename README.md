@@ -6,6 +6,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0015-3sum) |
+| [0045-jump-game-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0119-pascals-triangle-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -35,6 +36,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0119-pascals-triangle-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -95,6 +97,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0455-assign-cookies) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
