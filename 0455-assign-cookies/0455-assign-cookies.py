@@ -8,14 +8,8 @@ class Solution(object):
         s.sort()
         g.sort()
         j=i=0
-        c=0
-        while i<len(g):
-            if j==len(s):
-                break
-            if g[i]>s[j]:
-                j+=1
-            elif g[i]<=s[j]:
-                s.remove(s[j])
-                c+=1
+        while j<len(s) and i<len(g):
+            if g[i]<=s[j]:
                 i+=1
-        return c
+            j+=1
+        return i
