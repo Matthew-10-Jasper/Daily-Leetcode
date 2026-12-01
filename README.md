@@ -18,6 +18,7 @@
 | [0455-assign-cookies](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0455-assign-cookies) |
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+| [0860-lemonade-change](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0860-lemonade-change) |
 | [1470-shuffle-the-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1470-shuffle-the-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -100,6 +101,7 @@
 | [0045-jump-game-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0860-lemonade-change) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
