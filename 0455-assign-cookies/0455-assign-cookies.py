@@ -5,8 +5,8 @@ class Solution(object):
         :type s: List[int]
         :rtype: int
         """
-        g.sort()
         s.sort()
+        g.sort()
         j=i=0
         c=0
         while i<len(g):
