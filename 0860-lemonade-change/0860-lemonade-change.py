@@ -4,6 +4,8 @@ class Solution(object):
         :type bills: List[int]
         :rtype: bool
         """
+        if bills[0]!=5:
+            return False
         f=t=0
         for i in bills:
             if i==5:
