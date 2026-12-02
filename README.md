@@ -9,6 +9,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0045-jump-game-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
@@ -57,6 +58,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
 ## Hash Table
@@ -131,6 +133,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
