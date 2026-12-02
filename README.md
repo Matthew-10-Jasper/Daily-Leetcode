@@ -34,6 +34,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1882-process-tasks-using-servers](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
+| [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1929-concatenation-of-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -61,6 +62,7 @@
 | [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
+| [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -245,6 +247,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0875-koko-eating-bananas](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Quicksort
 |  |
 | ------- |
