@@ -24,6 +24,7 @@
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0860-lemonade-change](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0860-lemonade-change) |
+| [0875-koko-eating-bananas](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1470-shuffle-the-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1470-shuffle-the-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -235,6 +236,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0875-koko-eating-bananas](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Quicksort
 |  |
 | ------- |
