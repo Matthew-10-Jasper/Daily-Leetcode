@@ -33,6 +33,7 @@
 | [0860-lemonade-change](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1260-shift-2d-grid](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1260-shift-2d-grid) |
 | [1470-shuffle-the-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1470-shuffle-the-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -70,6 +71,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0289-game-of-life](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0498-diagonal-traverse) |
+| [1260-shift-2d-grid](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1260-shift-2d-grid) |
 | [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
@@ -165,6 +167,7 @@
 | [0289-game-of-life](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0498-diagonal-traverse) |
+| [1260-shift-2d-grid](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1260-shift-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
