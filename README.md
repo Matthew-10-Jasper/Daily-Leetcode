@@ -13,6 +13,7 @@
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -62,10 +63,12 @@
 | [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0763-partition-labels](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0763-partition-labels) |
