@@ -17,6 +17,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0134-gas-station) |
 | [0209-minimum-size-subarray-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0239-sliding-window-maximum) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0763-partition-labels](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0763-partition-labels) |
@@ -255,4 +257,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0455-assign-cookies) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
