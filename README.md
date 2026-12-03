@@ -26,6 +26,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0455-assign-cookies) |
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
+| [0498-diagonal-traverse](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0498-diagonal-traverse) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0860-lemonade-change](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -65,6 +66,7 @@
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0498-diagonal-traverse](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0498-diagonal-traverse) |
 | [1901-find-a-peak-element-ii](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
@@ -156,6 +158,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0495-teemo-attacking) |
+| [0498-diagonal-traverse](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0498-diagonal-traverse) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
