@@ -22,6 +22,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0289-game-of-life](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0289-game-of-life) |
+| [0380-insert-delete-getrandom-o1](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0414-third-maximum-number](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -75,6 +76,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0380-insert-delete-getrandom-o1](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0763-partition-labels](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0763-partition-labels) |
@@ -145,6 +147,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0048-rotate-image) |
+| [0380-insert-delete-getrandom-o1](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -267,4 +270,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/Matthew-10-Jasper/Daily-Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
